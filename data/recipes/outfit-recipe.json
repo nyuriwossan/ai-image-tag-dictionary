@@ -1,0 +1,26 @@
+{
+  "id": "outfit-recipe",
+  "ja": "衣装レシピ",
+  "description": "スロットを順に選ぶと衣装のプロンプトが組み上がります。空のスロットは飛ばして構いません。",
+  "slots": [
+    {"id":"base","ja":"服の基本形","required":true,"options":["dress","gown","blouse","shirt","jacket","coat","robe","corset","school-uniform","kimono","military-uniform","fantasy-armor","butler-suit","vest","cape"]},
+    {"id":"silhouette","ja":"シルエット","required":false,"options":["fitted-silhouette","slim-silhouette","loose-fitting","oversized","a-line-dress","mermaid-silhouette","flared-silhouette","voluminous-skirt","high-waisted","cinched-waist"]},
+    {"id":"neckline","ja":"襟・首元","required":false,"options":["high-collar","standing-collar","mandarin-collar","sailor-collar","peter-pan-collar","ruffled-collar","lace-collar","open-collar","square-neckline","sweetheart-neckline","off-shoulder","halter-neck","turtleneck"]},
+    {"id":"sleeves","ja":"袖","required":false,"options":["sleeveless","short-sleeves","long-sleeves","puff-sleeves","bishop-sleeves","bell-sleeves","lantern-sleeves","flared-sleeves","detached-sleeves","sheer-sleeves","rolled-up-sleeves"]},
+    {"id":"hem","ja":"裾・スカート","required":false,"options":["pleated-skirt","layered-skirt","tiered-skirt","ruffled-hem","asymmetrical-hem","high-low-skirt","slit-skirt","train","fishtail-hem","flowing-skirt"]},
+    {"id":"fabric","ja":"素材","required":false,"options":["cotton","silk","satin","velvet","chiffon","organza","lace","brocade","leather","sheer-fabric","metallic-fabric","iridescent-fabric"]},
+    {"id":"decoration","ja":"装飾（複数可）","required":false,"multiple":true,"max":4,"options":["frills","ruffles","lace-trim","ribbon-details","bow-details","gold-embroidery","silver-embroidery","floral-embroidery","filigree-patterns","pearl-decorations","gemstone-embellishments","gold-chains","gold-trim","epaulettes","decorative-brooch","feather-decorations","corset-lacing"]},
+    {"id":"position","ja":"装飾の位置（複数可）","required":false,"multiple":true,"max":3,"options":["around-the-neckline","along-the-sleeves","along-the-hem","across-the-bodice","around-the-waist","on-the-shoulders","on-the-cuffs","on-the-chest"]}
+  ],
+  "conflicts": [
+    {"ids":["sleeveless","puff-sleeves"],"warn":"袖なしとパフスリーブは同時に成立しません。"},
+    {"ids":["sleeveless","bishop-sleeves"],"warn":"袖なしとビショップスリーブは同時に成立しません。"},
+    {"ids":["sleeveless","long-sleeves"],"warn":"袖なしと長袖は同時に成立しません。"},
+    {"ids":["turtleneck","off-shoulder"],"warn":"タートルネックとオフショルダーは矛盾します。"},
+    {"ids":["turtleneck","sweetheart-neckline"],"warn":"タートルネックと胸元の開いたネックラインは矛盾します。"},
+    {"ids":["fitted-silhouette","oversized"],"warn":"フィットとオーバーサイズは両立しません。"},
+    {"ids":["fitted-silhouette","loose-fitting"],"warn":"フィットとルーズは両立しません。"},
+    {"ids":["mermaid-silhouette","voluminous-skirt"],"warn":"マーメイドとボリュームスカートは形が競合します。"},
+    {"ids":["kimono","off-shoulder"],"warn":"着物とオフショルダーの組み合わせは崩れやすくなります。"}
+  ]
+}

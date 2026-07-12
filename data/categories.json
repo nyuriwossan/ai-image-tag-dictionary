@@ -1,0 +1,368 @@
+{
+  "categories": [
+    {
+      "id": "eyes",
+      "ja": "目・瞳・視線",
+      "short": "目",
+      "icon": "👁",
+      "accent": "#7fb8f0",
+      "subcategories": [
+        {
+          "id": "eye-shape",
+          "ja": "目の形"
+        },
+        {
+          "id": "eyelids",
+          "ja": "まぶた・開き方"
+        },
+        {
+          "id": "gaze-direction",
+          "ja": "視線方向"
+        },
+        {
+          "id": "gaze-impression",
+          "ja": "視線の印象"
+        },
+        {
+          "id": "iris-light",
+          "ja": "瞳・光"
+        },
+        {
+          "id": "eye-color",
+          "ja": "目の色"
+        }
+      ]
+    },
+    {
+      "id": "hair",
+      "ja": "髪型・髪色",
+      "short": "髪",
+      "icon": "💇",
+      "accent": "#f0a0c0",
+      "subcategories": [
+        {
+          "id": "hair-length",
+          "ja": "長さ"
+        },
+        {
+          "id": "hair-cut",
+          "ja": "カット・形"
+        },
+        {
+          "id": "bangs",
+          "ja": "前髪"
+        },
+        {
+          "id": "hair-texture",
+          "ja": "質感・ボリューム"
+        },
+        {
+          "id": "hair-motion",
+          "ja": "動き"
+        },
+        {
+          "id": "hair-style",
+          "ja": "結び方・アレンジ"
+        },
+        {
+          "id": "hair-coloring",
+          "ja": "配色"
+        },
+        {
+          "id": "hair-color",
+          "ja": "髪色"
+        }
+      ]
+    },
+    {
+      "id": "outfit",
+      "ja": "衣装・服飾装飾",
+      "short": "衣装",
+      "icon": "👗",
+      "accent": "#f0c060",
+      "subcategories": [
+        {
+          "id": "garment",
+          "ja": "服の基本形"
+        },
+        {
+          "id": "silhouette",
+          "ja": "シルエット"
+        },
+        {
+          "id": "neckline",
+          "ja": "襟・首元"
+        },
+        {
+          "id": "sleeves",
+          "ja": "袖"
+        },
+        {
+          "id": "hem-skirt",
+          "ja": "裾・スカート"
+        },
+        {
+          "id": "fabric",
+          "ja": "素材"
+        },
+        {
+          "id": "fabric-decoration",
+          "ja": "布装飾"
+        },
+        {
+          "id": "embroidery",
+          "ja": "刺繍・模様"
+        },
+        {
+          "id": "jewelry-decoration",
+          "ja": "宝飾"
+        },
+        {
+          "id": "metal-decoration",
+          "ja": "金属・構造装飾"
+        },
+        {
+          "id": "fantasy-decoration",
+          "ja": "幻想装飾"
+        },
+        {
+          "id": "decoration-position",
+          "ja": "装飾位置"
+        },
+        {
+          "id": "wafuku",
+          "ja": "和装・小物"
+        }
+      ]
+    },
+    {
+      "id": "coloring",
+      "ja": "塗り・線画・質感",
+      "short": "塗り",
+      "icon": "🎨",
+      "accent": "#b8a0ff",
+      "subcategories": [
+        {
+          "id": "art-medium",
+          "ja": "表現形式"
+        },
+        {
+          "id": "realism",
+          "ja": "写実度"
+        },
+        {
+          "id": "shading-style",
+          "ja": "塗り方"
+        },
+        {
+          "id": "shadow",
+          "ja": "陰影"
+        },
+        {
+          "id": "lineart",
+          "ja": "線画"
+        },
+        {
+          "id": "finish",
+          "ja": "仕上げ"
+        }
+      ]
+    },
+    {
+      "id": "pose",
+      "ja": "ポーズ・動作",
+      "short": "ポーズ",
+      "icon": "🧍",
+      "accent": "#60c4e8",
+      "subcategories": [
+        {
+          "id": "base-posture",
+          "ja": "基本姿勢"
+        },
+        {
+          "id": "body-direction",
+          "ja": "体の向き"
+        },
+        {
+          "id": "hands-arms",
+          "ja": "手・腕"
+        },
+        {
+          "id": "legs-balance",
+          "ja": "脚・重心"
+        },
+        {
+          "id": "pose-mood",
+          "ja": "雰囲気"
+        }
+      ]
+    },
+    {
+      "id": "background",
+      "ja": "背景・空間",
+      "short": "背景",
+      "icon": "🏞",
+      "accent": "#80d4b0",
+      "subcategories": [
+        {
+          "id": "location",
+          "ja": "場所"
+        },
+        {
+          "id": "architecture",
+          "ja": "建築・世界観"
+        },
+        {
+          "id": "time-weather",
+          "ja": "時間・天候"
+        },
+        {
+          "id": "bg-density",
+          "ja": "背景の密度"
+        },
+        {
+          "id": "depth",
+          "ja": "奥行き・見せ方"
+        }
+      ]
+    },
+    {
+      "id": "expression",
+      "ja": "表情・口元",
+      "short": "表情",
+      "icon": "🙂",
+      "accent": "#f0855f",
+      "subcategories": [
+        {
+          "id": "smile",
+          "ja": "笑顔"
+        },
+        {
+          "id": "mouth",
+          "ja": "口元"
+        },
+        {
+          "id": "emotion",
+          "ja": "感情"
+        },
+        {
+          "id": "face-direction",
+          "ja": "顔・頭の向き"
+        }
+      ]
+    },
+    {
+      "id": "framing",
+      "ja": "構図・アングル",
+      "short": "構図",
+      "icon": "📐",
+      "accent": "#e8b8d8",
+      "subcategories": [
+        {
+          "id": "shot-distance",
+          "ja": "撮影距離"
+        },
+        {
+          "id": "camera-angle",
+          "ja": "カメラアングル"
+        },
+        {
+          "id": "lens",
+          "ja": "レンズ感"
+        }
+      ]
+    },
+    {
+      "id": "lighting",
+      "ja": "光・ライティング",
+      "short": "光",
+      "icon": "💡",
+      "accent": "#f0e08a",
+      "subcategories": [
+        {
+          "id": "light-direction",
+          "ja": "光の方向"
+        },
+        {
+          "id": "light-quality",
+          "ja": "光の質"
+        },
+        {
+          "id": "light-effect",
+          "ja": "光の演出"
+        },
+        {
+          "id": "light-source",
+          "ja": "光源"
+        }
+      ]
+    },
+    {
+      "id": "color",
+      "ja": "色・カラー",
+      "short": "色",
+      "icon": "🌈",
+      "accent": "#c7929f",
+      "subcategories": [
+        {
+          "id": "palette",
+          "ja": "パレット・色温度"
+        },
+        {
+          "id": "tone",
+          "ja": "トーン・コントラスト"
+        },
+        {
+          "id": "special",
+          "ja": "配色技法"
+        }
+      ]
+    },
+    {
+      "id": "quality",
+      "ja": "品質・補助",
+      "short": "品質",
+      "icon": "✨",
+      "accent": "#a8c8a0",
+      "subcategories": [
+        {
+          "id": "quality-boost",
+          "ja": "品質ブースト"
+        },
+        {
+          "id": "detail-boost",
+          "ja": "ディテール強化"
+        },
+        {
+          "id": "part-detail",
+          "ja": "部位別の描き込み"
+        },
+        {
+          "id": "style-boost",
+          "ja": "スタイル指定"
+        }
+      ]
+    },
+    {
+      "id": "negative",
+      "ja": "ネガティブ",
+      "short": "NG",
+      "icon": "🚫",
+      "accent": "#9088a8",
+      "subcategories": [
+        {
+          "id": "neg-quality",
+          "ja": "品質系の除外"
+        },
+        {
+          "id": "neg-body",
+          "ja": "体・手の破綻除外"
+        },
+        {
+          "id": "neg-unwanted",
+          "ja": "不要物の除外"
+        }
+      ]
+    }
+  ]
+}

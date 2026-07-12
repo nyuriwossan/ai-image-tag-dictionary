@@ -1,0 +1,25 @@
+{
+  "version": "1.0.0",
+  "tagFiles": [
+    "data/tags/eyes.json",
+    "data/tags/hair.json",
+    "data/tags/outfit.json",
+    "data/tags/coloring.json",
+    "data/tags/poses.json",
+    "data/tags/backgrounds.json",
+    "data/tags/expressions.json",
+    "data/tags/framing.json",
+    "data/tags/lighting.json",
+    "data/tags/colors.json",
+    "data/tags/quality.json",
+    "data/tags/negative.json"
+  ],
+  "comparisonsFile": "data/comparisons.json",
+  "categoriesFile": "data/categories.json",
+  "aliasesFile": "data/search-aliases.json",
+  "recipeFiles": [
+    "data/recipes/outfit-recipe.json",
+    "data/recipes/pose-recipe.json",
+    "data/recipes/background-recipe.json"
+  ]
+}

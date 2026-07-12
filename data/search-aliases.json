@@ -1,0 +1,353 @@
+{
+  "aliases": [
+    {
+      "term": "アンニュイ",
+      "normalized": "あんにゅい",
+      "note": "「アンニュイ」は複数の要素の組み合わせで表現します。近い候補：",
+      "tagIds": [
+        "half-lidded-eyes",
+        "downcast-eyes",
+        "languid-expression",
+        "melancholic-expression",
+        "distant-gaze",
+        "hooded-eyes"
+      ]
+    },
+    {
+      "term": "儚い",
+      "normalized": "はかない",
+      "note": "「儚さ」は目・表情・色・光の組み合わせで作れます。近い候補：",
+      "tagIds": [
+        "glassy-eyes",
+        "downcast-eyes",
+        "melancholic-expression",
+        "pale-blue-eyes",
+        "pastel-colors",
+        "low-contrast",
+        "backlighting",
+        "ethereal-glow"
+      ]
+    },
+    {
+      "term": "豪華",
+      "normalized": "ごうか",
+      "note": "「豪華さ」は装飾・素材・背景で表現できます。近い候補：",
+      "tagIds": [
+        "gold-embroidery",
+        "gold-trim",
+        "richly-decorated-interior",
+        "baroque-palace",
+        "jewel-tones",
+        "intricate-details",
+        "velvet",
+        "brocade"
+      ]
+    },
+    {
+      "term": "大人っぽい",
+      "normalized": "おとなっぽい",
+      "note": "「大人っぽさ」の方向はいくつかあります。近い候補：",
+      "tagIds": [
+        "narrow-eyes",
+        "muted-colors",
+        "languid-expression",
+        "legs-crossed",
+        "subtle-catchlights",
+        "elegant-pose",
+        "sidelong-glance"
+      ]
+    },
+    {
+      "term": "エモい",
+      "normalized": "えもい",
+      "note": "「エモさ」は光と時間帯の演出が近道です。近い候補：",
+      "tagIds": [
+        "golden-hour",
+        "backlighting",
+        "lens-flare",
+        "vintage-photo-tone",
+        "floating-dust-particles",
+        "looking-into-the-distance",
+        "at-dusk"
+      ]
+    },
+    {
+      "term": "色気",
+      "normalized": "いろけ",
+      "note": "「色気」は目元・口元・仕草に分解できます。近い候補：",
+      "tagIds": [
+        "half-lidded-eyes",
+        "sidelong-glance",
+        "parted-lips",
+        "hooded-eyes",
+        "tousled-hair",
+        "holding-the-collar",
+        "hand-touching-face",
+        "languid-expression"
+      ]
+    },
+    {
+      "term": "かっこいい",
+      "normalized": "かっこいい",
+      "note": "「かっこよさ」の方向を選んでみてください。近い候補：",
+      "tagIds": [
+        "intense-gaze",
+        "confident-pose",
+        "arms-crossed",
+        "hand-in-pocket",
+        "dramatic-lighting",
+        "from-below",
+        "wide-stance"
+      ]
+    },
+    {
+      "term": "かわいい",
+      "normalized": "かわいい",
+      "note": "「可愛さ」は目・仕草・色で作れます。近い候補：",
+      "tagIds": [
+        "round-eyes",
+        "bright-smile",
+        "head-tilt",
+        "pastel-colors",
+        "twintails",
+        "blushing",
+        "large-irises"
+      ]
+    },
+    {
+      "term": "神秘的",
+      "normalized": "しんぴてき",
+      "note": "「神秘的」は光と色の演出が効きます。近い候補：",
+      "tagIds": [
+        "ethereal-glow",
+        "moonlight",
+        "foggy-atmosphere",
+        "amethyst-eyes",
+        "glowing-eyes",
+        "iridescent-colors",
+        "light-rays"
+      ]
+    },
+    {
+      "term": "ミステリアス",
+      "normalized": "みすてりあす",
+      "note": "「ミステリアス」に近い候補：",
+      "tagIds": [
+        "faint-smile",
+        "narrow-eyes",
+        "expressionless",
+        "no-eye-highlights",
+        "silhouette"
+      ]
+    },
+    {
+      "term": "透明感",
+      "normalized": "とうめいかん",
+      "note": "「透明感」は目・色・光の組み合わせです。近い候補：",
+      "tagIds": [
+        "glassy-eyes",
+        "pale-blue-eyes",
+        "soft-lighting",
+        "pastel-colors",
+        "low-contrast",
+        "glossy-finish"
+      ]
+    },
+    {
+      "term": "レトロ",
+      "normalized": "れとろ",
+      "note": "「レトロ」の方向を選んでみてください。近い候補：",
+      "tagIds": [
+        "vintage-photo-tone",
+        "sepia-tone",
+        "muted-colors"
+      ]
+    },
+    {
+      "term": "ゆめかわ",
+      "normalized": "ゆめかわ",
+      "note": "「ゆめかわ」に近い候補：",
+      "tagIds": [
+        "pastel-colors",
+        "soft-focus-finish",
+        "fluffy-hair",
+        "multiple-eye-highlights",
+        "gradient-eyes"
+      ]
+    },
+    {
+      "term": "病み",
+      "normalized": "やみ",
+      "note": "「病み」の雰囲気に近い候補：",
+      "tagIds": [
+        "no-eye-highlights",
+        "vacant-gaze",
+        "glassy-eyes",
+        "messy-hair"
+      ]
+    },
+    {
+      "term": "聖なる",
+      "normalized": "せいなる",
+      "note": "「聖性」の演出に近い候補：",
+      "tagIds": [
+        "ethereal-glow",
+        "light-rays",
+        "serene-expression",
+        "eyes-closed",
+        "stained-glass",
+        "top-lighting",
+        "gold-trim"
+      ]
+    },
+    {
+      "term": "退廃",
+      "normalized": "たいはい",
+      "note": "「退廃的」な雰囲気に近い候補：",
+      "tagIds": [
+        "ruins",
+        "overgrown-with-vines",
+        "muted-colors",
+        "languid-expression",
+        "melancholic-expression",
+        "foggy-atmosphere"
+      ]
+    },
+    {
+      "term": "クール",
+      "normalized": "くーる",
+      "note": "「クール」に近い候補：",
+      "tagIds": [
+        "narrow-eyes",
+        "expressionless",
+        "cool-color-palette",
+        "icy-blue-eyes",
+        "hand-in-pocket",
+        "piercing-gaze"
+      ]
+    },
+    {
+      "term": "優しい",
+      "normalized": "やさしい",
+      "note": "「優しさ」の表現に近い候補：",
+      "tagIds": [
+        "gentle-smile",
+        "soft-gaze",
+        "downturned-eyes",
+        "soft-lighting",
+        "warm-color-palette"
+      ]
+    },
+    {
+      "term": "王子様",
+      "normalized": "おうじさま",
+      "note": "「王子様」感に近い候補：",
+      "tagIds": [
+        "military-uniform",
+        "gold-embroidery",
+        "epaulettes",
+        "gold-trim",
+        "elegant-pose",
+        "palace-hall"
+      ]
+    },
+    {
+      "term": "お嬢様",
+      "normalized": "おじょうさま",
+      "note": "「お嬢様」感に近い候補：",
+      "tagIds": [
+        "ringlets",
+        "gown",
+        "frills",
+        "feet-together",
+        "elegant-pose",
+        "victorian-interior"
+      ]
+    },
+    {
+      "term": "執事",
+      "normalized": "しつじ",
+      "note": "「執事」に近い候補：",
+      "tagIds": [
+        "butler-suit",
+        "white-gloves",
+        "mansion-interior"
+      ]
+    },
+    {
+      "term": "和風",
+      "normalized": "わふう",
+      "note": "「和風」に近い候補：",
+      "tagIds": [
+        "kimono",
+        "hakama",
+        "haori",
+        "obi-sash",
+        "kanzashi",
+        "japanese-traditional-room",
+        "hime-cut"
+      ]
+    },
+    {
+      "term": "ファンタジー",
+      "normalized": "ふぁんたじー",
+      "note": "「ファンタジー」に近い候補：",
+      "tagIds": [
+        "fantasy-city",
+        "medieval-town",
+        "fantasy-armor",
+        "cape",
+        "glowing-ornaments",
+        "celestial-motifs"
+      ]
+    },
+    {
+      "term": "眠そう",
+      "normalized": "ねむそう",
+      "note": "「眠そう」に近い候補：",
+      "tagIds": [
+        "sleepy-gaze",
+        "half-lidded-eyes",
+        "heavy-eyelids",
+        "messy-hair"
+      ]
+    },
+    {
+      "term": "疲れ",
+      "normalized": "つかれ",
+      "note": "「疲れ」の表現に近い候補：",
+      "tagIds": [
+        "exhausted-posture",
+        "vacant-gaze",
+        "messy-hair"
+      ]
+    },
+    {
+      "term": "高貴",
+      "normalized": "こうき",
+      "note": "「高貴さ」に近い候補：",
+      "tagIds": [
+        "golden-amber-eyes",
+        "gold-embroidery",
+        "gold-trim",
+        "elegant-pose",
+        "chin-up",
+        "jewel-tones",
+        "palace-hall"
+      ]
+    },
+    {
+      "term": "影のある",
+      "normalized": "かげのある",
+      "note": "「影のある」雰囲気に近い候補：",
+      "tagIds": [
+        "silhouette",
+        "melancholic-expression",
+        "backlighting",
+        "muted-colors",
+        "faint-smile",
+        "looking-away"
+      ]
+    }
+  ]
+}

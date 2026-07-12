@@ -1,0 +1,65 @@
+{
+ "id": "background-recipe",
+ "ja": "背景レシピ",
+ "description": "場所→時間・天気→光→奥行きの順に選ぶと、空気感のある背景指定が組み上がります。空のスロットは飛ばして構いません。",
+ "slots": [
+  {
+   "id": "location",
+   "ja": "場所",
+   "required": true,
+   "options": ["bedroom", "classroom", "library", "cafe", "mansion-interior", "palace-hall", "garden", "forest", "flower-field", "city-street", "rooftop", "beach", "desert", "ruins", "fantasy-city", "japanese-traditional-room", "medieval-town"]
+  },
+  {
+   "id": "architecture-style",
+   "ja": "建築・様式（室内向け）",
+   "required": false,
+   "options": ["victorian-interior", "gothic-architecture", "baroque-palace", "art-nouveau-interior", "modern-minimalist-interior", "cyberpunk-city", "steampunk-workshop", "futuristic-laboratory"]
+  },
+  {
+   "id": "time-weather",
+   "ja": "時間・天気",
+   "required": false,
+   "options": ["at-dawn", "morning-light", "golden-hour", "at-dusk", "nighttime", "rainy-weather", "foggy-atmosphere", "snowy-scenery", "overcast-sky", "stormy-sky"]
+  },
+  {
+   "id": "light",
+   "ja": "光",
+   "required": false,
+   "options": ["soft-lighting", "dramatic-lighting", "backlighting", "rim-light", "light-rays", "moonlight", "candlelight", "neon-lights", "firelight", "dappled-sunlight", "ethereal-glow"]
+  },
+  {
+   "id": "bg-density",
+   "ja": "背景の密度",
+   "required": false,
+   "options": ["simple-background", "minimal-background", "detailed-background", "richly-decorated-interior", "spacious-interior", "atmospheric-background"]
+  },
+  {
+   "id": "depth",
+   "ja": "奥行き・ぼけ",
+   "required": false,
+   "options": ["blurred-background", "soft-focus-background", "shallow-depth-of-field", "deep-depth-of-field", "foreground-elements", "layered-background", "atmospheric-perspective"]
+  },
+  {
+   "id": "accent",
+   "ja": "空気のアクセント（複数可）",
+   "required": false,
+   "multiple": true,
+   "max": 3,
+   "options": ["floating-dust-particles", "flower-petals", "glowing-outline", "bokeh-lights", "lens-flare", "stained-glass", "overgrown-with-vines", "warm-light-through-large-windows"]
+  }
+ ],
+ "conflicts": [
+  {"ids": ["simple-background", "detailed-background"], "warn": "シンプル背景と描き込み背景は正反対の指定です。"},
+  {"ids": ["simple-background", "richly-decorated-interior"], "warn": "シンプル背景と装飾豊かな室内は矛盾します。"},
+  {"ids": ["shallow-depth-of-field", "deep-depth-of-field"], "warn": "浅い被写界深度と深い被写界深度は両立しません。"},
+  {"ids": ["blurred-background", "deep-depth-of-field"], "warn": "背景ぼかしとパンフォーカスは矛盾します。"},
+  {"ids": ["morning-light", "nighttime"], "warn": "朝の光と夜は両立しません。"},
+  {"ids": ["golden-hour", "nighttime"], "warn": "ゴールデンアワーと夜は両立しません。"},
+  {"ids": ["moonlight", "morning-light"], "warn": "月明かりと朝の光は両立しません。"},
+  {"ids": ["moonlight", "golden-hour"], "warn": "月明かりとゴールデンアワーは両立しません。"},
+  {"ids": ["snowy-scenery", "beach"], "warn": "組み合わせ自体は可能ですが、冬の海辺という特殊な画になります。意図的でなければ再考を。"},
+  {"ids": ["candlelight", "neon-lights"], "warn": "蝋燭とネオンは光の性質が正反対です。混ぜると光源が濁りやすくなります。"},
+  {"ids": ["desert", "rainy-weather"], "warn": "砂漠と雨は成立しにくい組み合わせです。"},
+  {"ids": ["detailed-background", "blurred-background"], "warn": "描き込み背景を指定してからぼかすと効果が相殺されがちです。"}
+ ]
+}

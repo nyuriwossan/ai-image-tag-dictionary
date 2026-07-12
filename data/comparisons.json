@@ -1,0 +1,211 @@
+{
+  "comparisons": [
+    {"id":"lowered-eyes-group","ja":"伏し目・目を閉じる系の違い","axis":"まぶたの開き具合と視線の落ち方","members":[
+      {"tagId":"half-lidded-eyes","note":"まぶたが半分。気だるさ・色気。目は開いている。"},
+      {"tagId":"downcast-eyes","note":"まぶたを伏せて視線を下へ落とす。憂い・物思い。"},
+      {"tagId":"looking-down","note":"視線だけ下向き。まぶたの開きはあまり変わらない。"},
+      {"tagId":"eyes-closed","note":"完全に閉じる。安らぎ・祈り。視線は存在しない。"}],
+     "tips":"「アンニュイ」に一番近いのはhalf-lidded、「儚い憂い」ならdowncast。単に下を見せたいだけならlooking-down。"},
+    {"id":"gaze-direction-group","ja":"視線方向の使い分け","axis":"視線がどこへ向くか（顔・体の向きは別指定）","members":[
+      {"tagId":"looking-at-viewer","note":"カメラ目線。視聴者との関係を作る基本。"},
+      {"tagId":"looking-away","note":"視線を外す。照れ・自然体・無関心。"},
+      {"tagId":"sidelong-glance","note":"顔は動かさず横目で見る。色気・挑発・警戒。"}],
+     "tips":"顔の向きはfacing viewerやprofile viewなど体・顔側のタグで別途指定すると意図が安定する。"},
+    {"id":"gaze-intensity-group","ja":"眼差しの強さの段階","axis":"視線に込める力の強さ","members":[
+      {"tagId":"soft-gaze","note":"力の抜けた優しい視線。癒し。"},
+      {"tagId":"intense-gaze","note":"真剣で意思のこもった視線。"},
+      {"tagId":"piercing-gaze","note":"突き刺すような鋭さ。威圧・カリスマ。"}],
+     "tips":"soft→intense→piercingの順に強くなる。優しいキャラにpiercingを混ぜると人格が変わって見えるので注意。"},
+    {"id":"eye-highlight-group","ja":"瞳の光の入れ方","axis":"瞳のハイライト・輝きの質","members":[
+      {"tagId":"glassy-eyes","note":"潤んで透明感。儚さ・放心にも寄る。"},
+      {"tagId":"luminous-eyes","note":"内側から輝くような明るさ。生命感。"},
+      {"tagId":"clear-eye-highlights","note":"ハイライトをくっきり。アニメ的な生き生き感。"}],
+     "tips":"儚い系にはglassy、主役感を出すならluminous、アニメ塗りとの相性はclear highlights。"},
+    {"id":"narrow-eye-group","ja":"「細い目」の混同注意","axis":"形状か動作かの区別","members":[
+      {"tagId":"narrow-eyes","note":"目の形が細い（生まれつきの形状）。クール。"},
+      {"tagId":"narrowed-eyes","note":"意図的に細める動作。疑い・警戒・微笑。"}],
+     "tips":"一字違いで意味が変わる代表例。切れ長のキャラデザにはnarrow、ジト目的な演技にはnarrowed。"},
+    {"id":"bangs-group","ja":"前髪の分け方の違い","axis":"前髪のラインと分かれ方","members":[
+      {"tagId":"blunt-bangs","note":"一直線に切り揃えた前髪。姫カット・重め。"},
+      {"tagId":"curtain-bangs","note":"中央で分かれて顔を囲むカーテン状。"},
+      {"tagId":"center-parted-bangs","note":"きっちりセンター分け。大人・端正。"},
+      {"tagId":"side-swept-bangs","note":"横に流す前髪。柔らかいこなれ感。"}],
+     "tips":"curtainとcenter-partedは似るが、curtainのほうが毛束が頬に沿って垂れる。"},
+    {"id":"curly-hair-group","ja":"ウェーブ〜巻き髪の段階","axis":"カールの強さと形","members":[
+      {"tagId":"wavy-hair","note":"ゆるいS字ウェーブ。ナチュラル。"},
+      {"tagId":"curly-hair","note":"はっきりしたカール。華やか。"},
+      {"tagId":"ringlets","note":"縦ロール。お嬢様・ゴシック。"}],
+     "tips":"wavy→curly→ringletsの順に巻きが強くなる。"},
+    {"id":"messy-hair-group","ja":"無造作ヘアの質感差","axis":"乱れ方・空気感の質","members":[
+      {"tagId":"fluffy-hair","note":"ふわふわと柔らかい。可愛い方向。"},
+      {"tagId":"messy-hair","note":"寝癖っぽい乱れ。ラフ・生活感。"},
+      {"tagId":"tousled-hair","note":"手ぐしでかき上げたような色気ある乱れ。"}],
+     "tips":"「無造作でかっこいい」はtousled、「だらしなくない乱れ」はfluffyが近い。"},
+    {"id":"two-tone-group","ja":"2色髪の入り方の違い","axis":"色の切り替わる位置と見え方","members":[
+      {"tagId":"inner-color","note":"内側だけ別色。動いた時にちらりと見える。"},
+      {"tagId":"two-tone-hair","note":"2色で構成された髪の総称。"},
+      {"tagId":"split-color-hair","note":"左右でぱっきり色が分かれる。"}],
+     "tips":"「透けたときだけ見える」ならinner、「左右半々」ならsplit。two-toneは配置がモデル任せになりやすい。"},
+    {"id":"voluminous-sleeves","ja":"ボリューム袖の違い","axis":"膨らむ位置と絞りの形","members":[
+      {"tagId":"puff-sleeves","note":"肩〜二の腕が丸く膨らむ。可愛い・少女的。"},
+      {"tagId":"bishop-sleeves","note":"腕全体がゆったり膨らみ手首で絞る。クラシカル。"},
+      {"tagId":"bell-sleeves","note":"袖口へ向かって釣鐘状に広がる。絞りなし。"},
+      {"tagId":"lantern-sleeves","note":"提灯状に膨らみ袖口で絞る。ドラマチック。"}],
+     "tips":"膨らみの位置：puff=肩、bishop=全体+手首絞り、bell=裾広がり、lantern=中間で大きく膨らむ。"},
+    {"id":"silhouette-group","ja":"細身シルエットの違い","axis":"体に沿う度合い","members":[
+      {"tagId":"fitted-silhouette","note":"体のラインに沿う。仕立ての良さ。"},
+      {"tagId":"slim-silhouette","note":"全体として細身な印象。fitted より緩い。"}],
+     "tips":"「体のラインを見せたい」ならfitted、「細見えする服」ならslim。"},
+    {"id":"collar-group","ja":"立ち襟系の違い","axis":"襟の高さと構造","members":[
+      {"tagId":"high-collar","note":"首まで覆う高い襟。軍服・ゴシック。"},
+      {"tagId":"standing-collar","note":"立ち上がった襟の総称。詰襟。"}],
+     "tips":"highは「高さ」、standingは「立っている構造」。詰襟制服ならstanding collarが素直。"},
+    {"id":"sheer-fabric-group","ja":"透け素材の違い","axis":"透け感と張りの質","members":[
+      {"tagId":"chiffon","note":"柔らかく流れる薄地。ふわり。"},
+      {"tagId":"organza","note":"張りのある透け素材。シルエットが立つ。"},
+      {"tagId":"sheer-fabric","note":"透ける素材の総称。"}],
+     "tips":"ふわっと流したいならchiffon、ドレスの立体感を保ちたいならorganza。"},
+    {"id":"glossy-fabric-group","ja":"光沢素材の違い","axis":"光り方の質","members":[
+      {"tagId":"satin","note":"なめらかで流れるような光沢。"},
+      {"tagId":"velvet","note":"深く沈む光沢。重厚・高級。"}],
+     "tips":"「つやっと流れる」ならsatin、「しっとり深い」ならvelvet。"},
+    {"id":"frill-group","ja":"フリル系装飾の違い","axis":"ひだの形と付き方","members":[
+      {"tagId":"frills","note":"縁に付く波状の飾りの総称。"},
+      {"tagId":"ruffles","note":"大きめで立体的なひだ飾り。"},
+      {"tagId":"gathers","note":"布を縫い縮めた細かいひだ。"}],
+     "tips":"甘ロリ系の縁飾りはfrills、ドレスの豪華なひだはruffles、布の寄せ自体はgathers。"},
+    {"id":"gold-decoration-group","ja":"金装飾の違い","axis":"金がどこにどう入るか","members":[
+      {"tagId":"gold-embroidery","note":"金糸の刺繍。面に模様として入る。"},
+      {"tagId":"gold-trim","note":"縁取りの金。ラインとして入る。"}],
+     "tips":"「金の模様を布一面に」ならembroidery、「縁だけ金で締める」ならtrim。併用も定番。"},
+    {"id":"realism-group","ja":"写実度の段階","axis":"アニメ寄り↔実写寄りの軸","members":[
+      {"tagId":"stylized","note":"様式化された表現。最もアニメ・イラスト寄り。"},
+      {"tagId":"anime-style-realism","note":"アニメ絵の枠内で立体感を強めた表現。"},
+      {"tagId":"semi-realistic","note":"アニメと実写の中間。骨格や陰影が現実寄り。"},
+      {"tagId":"realistic","note":"現実的な描写。絵画的リアルも含む。"},
+      {"tagId":"photorealistic","note":"写真と見紛うレベル。実写系モデル向け。"}],
+     "tips":"stylized→semi-realistic→photorealisticの軸。塗り方（painterly等）とは別軸なので混同しないこと。"},
+    {"id":"shading-style-group","ja":"塗り方の違い","axis":"影の付け方・塗りの様式","members":[
+      {"tagId":"flat-coloring","note":"影を最小限にしたフラット塗り。"},
+      {"tagId":"anime-coloring","note":"アニメ的なはっきりした影分け。"},
+      {"tagId":"cel-shading","note":"セル画風の段階的な影。輪郭が明確。"},
+      {"tagId":"soft-shading","note":"境界のにじむ柔らかい影。"},
+      {"tagId":"painterly-rendering","note":"筆致を感じる絵画的な塗り。"}],
+     "tips":"写実度（realism系）とは独立した軸。semi-realistic + painterlyのような組み合わせが可能。"},
+    {"id":"shadow-strength-group","ja":"影の強さの違い","axis":"陰影のコントラスト","members":[
+      {"tagId":"dramatic-shading","note":"演出的に強い陰影。"},
+      {"tagId":"high-contrast-shading","note":"明暗差そのものを強くする。"}],
+     "tips":"物語的な陰影演出ならdramatic、単純に影を濃くしたいならhigh-contrast。"},
+    {"id":"lineart-group","ja":"線画の違い","axis":"線の質と有無","members":[
+      {"tagId":"clean-lineart","note":"整った綺麗な線。"},
+      {"tagId":"crisp-linework","note":"シャープで硬質な線。"},
+      {"tagId":"soft-lineart","note":"柔らかくにじむ線。"},
+      {"tagId":"colored-lineart","note":"色トレスされた線。肌や髪に馴染む。"},
+      {"tagId":"lineless-art","note":"線なし。面と色だけで構成。"}],
+     "tips":"清潔感はclean、硬派な印象はcrisp、ふんわり系はsoft+colored、デザイン的にしたければlineless。"},
+    {"id":"smile-group","ja":"微笑みの段階","axis":"笑みの大きさと温度","members":[
+      {"tagId":"gentle-smile","note":"包み込む優しさ。目元も緩む。"},
+      {"tagId":"soft-smile","note":"自然な柔らかい笑み。"},
+      {"tagId":"faint-smile","note":"かすかな口角。ミステリアス。"},
+      {"tagId":"subtle-smile","note":"気づくか気づかないか。静けさ・上品。"}],
+     "tips":"gentle→soft→faint→subtleの順に控えめになる。「含みのある笑み」はfaintが近い。"},
+    {"id":"smirk-group","ja":"不敵な笑みの違い","axis":"企み・挑発の温度差","members":[
+      {"tagId":"smirk","note":"片側の口角。不敵・余裕・悪役。"},
+      {"tagId":"playful-smirk","note":"いたずらっぽい。悪意なし。"},
+      {"tagId":"mischievous-smile","note":"何か企んでそうな明るい笑顔。"},
+      {"tagId":"grin","note":"歯を見せた大きな笑い。快活にも挑発にも。"}],
+     "tips":"悪役の余裕はsmirk、小悪魔はplayful、無邪気な企みはmischievous。"},
+    {"id":"body-direction-group","ja":"体の向きの違い","axis":"体幹がどこを向くか（顔・視線は別）","members":[
+      {"tagId":"facing-viewer","note":"正面。堂々・対峙。"},
+      {"tagId":"three-quarter-body-view","note":"斜め45度。立体感の出る定番。"},
+      {"tagId":"body-facing-sideways","note":"真横。輪郭・プロフィール的。"},
+      {"tagId":"back-facing-viewer","note":"背中。振り返り視線と好相性。"}],
+     "tips":"迷ったらthree-quarter。looking at viewerと組み合わせると「体は斜め・視線はこちら」が作れる。"},
+    {"id":"standing-pose-group","ja":"自然な立ち姿の違い","axis":"重心の置き方","members":[
+      {"tagId":"weight-on-one-leg","note":"片脚重心。日常的な自然さ。"},
+      {"tagId":"contrapposto","note":"S字を描く古典的な優美さ。彫刻的。"}],
+     "tips":"「棒立ち回避」だけならweight on one leg、「絵として美しい立ち姿」ならcontrapposto。"},
+    {"id":"pose-mood-group","ja":"ポーズの雰囲気指定","axis":"姿勢全体の空気感（具体的な手足は別指定）","members":[
+      {"tagId":"relaxed-posture","note":"脱力・自然体。"},
+      {"tagId":"confident-pose","note":"堂々。自信。"},
+      {"tagId":"elegant-pose","note":"優雅・上品。"},
+      {"tagId":"dynamic-pose","note":"躍動。アクション。"}],
+     "tips":"雰囲気タグは具体ポーズ（arms crossed等）と併用すると意図が安定する。"},
+    {"id":"shot-distance-group","ja":"撮影距離の段階","axis":"どこまで写るか","members":[
+      {"tagId":"close-up","note":"顔に大きく寄る。"},
+      {"tagId":"face-focus","note":"顔が主役。close-upより余裕。"},
+      {"tagId":"headshot","note":"頭部全体。"},
+      {"tagId":"bust-shot","note":"胸から上。アイコン定番。"},
+      {"tagId":"upper-body","note":"上半身。"},
+      {"tagId":"waist-up","note":"腰から上。手のポーズも入る。"},
+      {"tagId":"cowboy-shot","note":"太もも中程から上。立ち絵定番。"},
+      {"tagId":"knee-up","note":"膝から上。"},
+      {"tagId":"full-body","note":"全身。衣装全体を見せる。"}],
+     "tips":"衣装を見せたいならcowboy shot以下、表情勝負ならbust shot以上が目安。"},
+    {"id":"camera-angle-group","ja":"カメラアングルの違い","axis":"カメラの高さ（距離ではない）","members":[
+      {"tagId":"from-below","note":"下から見上げる。迫力・威厳。"},
+      {"tagId":"low-angle","note":"from belowとほぼ同義。"},
+      {"tagId":"from-above","note":"上から見下ろす。可愛さ・無防備。"},
+      {"tagId":"high-angle","note":"from aboveとほぼ同義。"}],
+     "tips":"from below/aboveのほうがアニメ系モデルでは通りやすい傾向。looking up/down（視線）とは別物。"},
+    {"id":"depth-group","ja":"ぼけ・被写界深度の違い","axis":"ピントの合う範囲","members":[
+      {"tagId":"blurred-background","note":"背景をぼかす指定。手軽。"},
+      {"tagId":"shallow-depth-of-field","note":"写真用語での強いぼけ。一眼レフ風。"},
+      {"tagId":"deep-depth-of-field","note":"全体にピント。風景重視。"}],
+     "tips":"キャラを立たせたいならblurredかshallow、背景も見せたいならdeep。"},
+    {"id":"bg-density-group","ja":"背景の情報量","axis":"背景の描き込み密度","members":[
+      {"tagId":"simple-background","note":"単色・簡素。キャラが主役。"},
+      {"tagId":"detailed-background","note":"細部まで描く。世界観・没入感。"}],
+     "tips":"両方入れると綱引きになる。どちらを主役にするか先に決めること。"},
+    {"id":"western-interior-group","ja":"洋風建築様式の違い","axis":"時代・装飾の様式","members":[
+      {"tagId":"victorian-interior","note":"19世紀英国。重厚・アンティーク。"},
+      {"tagId":"gothic-architecture","note":"尖塔・ステンドグラス。荘厳。"},
+      {"tagId":"baroque-palace","note":"金装飾過多。豪華絢爛。"}],
+     "tips":"「お屋敷」ならvictorian、「大聖堂」ならgothic、「ベルサイユ」ならbaroque。"},
+    {"id":"time-of-day-group","ja":"夕方〜夜の時間帯","axis":"光の色と空の状態","members":[
+      {"tagId":"golden-hour","note":"金色の光。エモさの代表。"},
+      {"tagId":"at-dusk","note":"日没直後。青と橙の混在。"},
+      {"tagId":"nighttime","note":"夜。光源指定と併用推奨。"}],
+     "tips":"golden hour→dusk→nightの順に暗くなる。夜は月光やネオンなど光源を足すと画面が締まる。"},
+    {"id":"light-quality-group","ja":"光の質の違い","axis":"影の硬さ・明暗の演出度","members":[
+      {"tagId":"soft-lighting","note":"柔らかい影。優しい雰囲気。"},
+      {"tagId":"diffused-lighting","note":"全体に回る均一光。自然。"},
+      {"tagId":"hard-lighting","note":"くっきりした影。ドラマ性。"},
+      {"tagId":"dramatic-lighting","note":"明暗差の強い演出光。"},
+      {"tagId":"cinematic-lighting","note":"映画的な総合演出。効きはモデル依存。"},
+      {"tagId":"chiaroscuro","note":"古典絵画的な明暗法。"}],
+     "tips":"迷ったらsoft。物語性を足すならdramatic、絵画寄りに振るならchiaroscuro。"},
+    {"id":"light-direction-group","ja":"光の方向の違い","axis":"光源の位置","members":[
+      {"tagId":"backlighting","note":"背後から。輪郭が光り顔は陰る。"},
+      {"tagId":"rim-light","note":"輪郭の縁取り光。顔は明るく残せる。"},
+      {"tagId":"side-lighting","note":"横から。顔に立体感。"}],
+     "tips":"「逆光のエモさ＋表情も見せたい」ときはbacklightingよりrim lightが扱いやすい。"},
+    {"id":"palette-temp-group","ja":"色温度の違い","axis":"画面全体の暖冷","members":[
+      {"tagId":"warm-color-palette","note":"赤橙黄。温もり・夕景。"},
+      {"tagId":"cool-color-palette","note":"青紫緑。静けさ・夜・冬。"}],
+     "tips":"時間帯タグ（golden hour等）と方向を揃えると破綻しにくい。"},
+    {"id":"saturation-group","ja":"彩度の違い","axis":"色の鮮やかさ","members":[
+      {"tagId":"pastel-colors","note":"淡く柔らかい。ゆめかわ。"},
+      {"tagId":"vivid-colors","note":"鮮やか。ポップ。"},
+      {"tagId":"muted-colors","note":"くすみ。大人・ヴィンテージ。"}],
+     "tips":"「大人っぽい」はmuted、「儚い」はpastel+low contrastの組み合わせが近い。"},
+    {"id":"contrast-group","ja":"コントラストの違い","axis":"明暗差の大きさ","members":[
+      {"tagId":"high-contrast","note":"メリハリ。力強い。"},
+      {"tagId":"low-contrast","note":"淡く霞む。柔らかい。"}],
+     "tips":"lowはfoggyやpastelと、highはdramatic lightingと相性がいい。"},
+    {"id":"mono-group","ja":"単色調の違い","axis":"色を排した表現の種類","members":[
+      {"tagId":"monochrome","note":"白黒。"},
+      {"tagId":"sepia-tone","note":"茶褐色。古写真・郷愁。"}],
+     "tips":"差し色（color accent）と組み合わせると1色だけ効かせる表現ができる。"},
+    {"id":"quality-boost-group","ja":"品質タグの違い","axis":"慣習的な強さ（効果はモデル依存）","members":[
+      {"tagId":"masterpiece","note":"アニメ系モデルの定番。先頭に置く慣習。"},
+      {"tagId":"best-quality","note":"masterpieceとセット使いが多い。"},
+      {"tagId":"high-quality","note":"汎用・控えめ。"}],
+     "tips":"効くかどうかはモデル次第。PIXAI系ではmasterpiece, best qualityのセットが慣習として広く使われている。"},
+    {"id":"detail-boost-group","ja":"ディテール指定の違い","axis":"密度の方向性","members":[
+      {"tagId":"ultra-detailed","note":"全体の描き込み密度を最大方向へ。"},
+      {"tagId":"highly-detailed","note":"やや控えめな密度指定。"},
+      {"tagId":"intricate-details","note":"装飾・模様の複雑さ方向。"}],
+     "tips":"「豪華な衣装を細かく」はintricate、「画面全体を高密度に」はultra-detailedが向く。"}
+  ]
+}

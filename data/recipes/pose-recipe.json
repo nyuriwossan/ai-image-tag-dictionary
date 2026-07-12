@@ -1,0 +1,61 @@
+{
+ "id": "pose-recipe",
+ "ja": "ポーズレシピ",
+ "description": "体の向き→姿勢→手→視線の順に選ぶと、破綻しにくいポーズ指定が組み上がります。空のスロットは飛ばして構いません。",
+ "slots": [
+  {
+   "id": "base-posture",
+   "ja": "基本姿勢",
+   "required": true,
+   "options": ["standing", "sitting", "kneeling", "crouching", "squatting", "lying-down", "leaning", "reclining", "walking", "running"]
+  },
+  {
+   "id": "body-direction",
+   "ja": "体の向き",
+   "required": false,
+   "options": ["facing-viewer", "three-quarter-body-view", "body-facing-sideways", "back-facing-viewer", "twisting-torso", "turning-around"]
+  },
+  {
+   "id": "hands-arms",
+   "ja": "手・腕（複数可）",
+   "required": false,
+   "multiple": true,
+   "max": 2,
+   "options": ["arms-crossed", "hands-behind-back", "one-hand-on-hip", "hand-on-chest", "hand-touching-face", "hand-in-pocket", "reaching-out", "covering-mouth", "adjusting-glasses", "holding-the-collar"]
+  },
+  {
+   "id": "legs-balance",
+   "ja": "脚・重心",
+   "required": false,
+   "options": ["legs-crossed", "one-knee-raised", "weight-on-one-leg", "contrapposto", "wide-stance", "feet-together", "tiptoeing", "stepping-forward"]
+  },
+  {
+   "id": "gaze",
+   "ja": "視線",
+   "required": false,
+   "options": ["looking-at-viewer", "looking-away", "looking-down", "looking-up", "looking-over-shoulder", "sidelong-glance", "downcast-eyes", "eyes-closed"]
+  },
+  {
+   "id": "pose-mood",
+   "ja": "姿勢の雰囲気",
+   "required": false,
+   "options": ["relaxed-posture", "confident-pose", "shy-pose", "playful-pose", "elegant-pose", "dynamic-pose", "tense-posture", "exhausted-posture"]
+  }
+ ],
+ "conflicts": [
+  {"ids": ["lying-down", "walking"], "warn": "横たわると歩行は同時に成立しません。"},
+  {"ids": ["lying-down", "running"], "warn": "横たわると走行は同時に成立しません。"},
+  {"ids": ["sitting", "standing"], "warn": "座りと立ちは同時に成立しません。"},
+  {"ids": ["sitting", "walking"], "warn": "座りと歩行は同時に成立しません。"},
+  {"ids": ["legs-crossed", "standing"], "warn": "脚組みは座り姿勢向きです。立ち姿と併用すると崩れやすくなります。"},
+  {"ids": ["legs-crossed", "wide-stance"], "warn": "脚組みと足を開いた立ち姿は矛盾します。"},
+  {"ids": ["arms-crossed", "reaching-out"], "warn": "腕組みと手を伸ばす動作は両立しません。"},
+  {"ids": ["arms-crossed", "hands-behind-back"], "warn": "腕組みと後ろ手は両立しません。"},
+  {"ids": ["hand-in-pocket", "hands-behind-back"], "warn": "両方の手の位置指定が競合します。片方に絞るのが安全です。"},
+  {"ids": ["eyes-closed", "looking-at-viewer"], "warn": "閉じた目とカメラ目線は両立しません。"},
+  {"ids": ["relaxed-posture", "tense-posture"], "warn": "リラックスと緊張は正反対の指定です。"},
+  {"ids": ["dynamic-pose", "exhausted-posture"], "warn": "躍動と虚脱は正反対の指定です。"},
+  {"ids": ["back-facing-viewer", "facing-viewer"], "warn": "正面向きと後ろ向きは両立しません。振り返り視線ならlooking over shoulderを。"},
+  {"ids": ["contrapposto", "feet-together"], "warn": "コントラポストは片脚重心なので、足を揃える指定と矛盾します。"}
+ ]
+}
